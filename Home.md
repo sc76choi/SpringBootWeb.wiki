@@ -9,8 +9,11 @@
 * DevTools  
 	+ [mvnrepository](https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-devtools) : Spring Boot DevTools  
 
-* MyBatis Spring Boot Starter
-	+ [mvnrepository](https://mvnrepository.com/artifact/org.mybatis.spring.boot/mybatis-spring-boot-starter)
+* MyBatis
+	+ [mvnrepository](https://mvnrepository.com/artifact/org.mybatis.spring.boot/mybatis-spring-boot-starter) : MyBatis Spring Boot Starter
+
+* JDBC
+	+ [mvnrepository](https://mvnrepository.com/artifact/mysql/mysql-connector-java) : MySQL Connector/J
 
 * jsp: /WEB-INF/view/  
 
