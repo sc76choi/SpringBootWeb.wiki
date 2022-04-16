@@ -9,6 +9,9 @@
 * DevTools  
 	+ [mvnrepository](https://mvnrepository.com/artifact/org.springframework.boot/spring-boot-devtools) : Spring Boot DevTools  
 
+* MyBatis Spring Boot Starter
+	+ [mvnrepository](https://mvnrepository.com/artifact/org.mybatis.spring.boot/mybatis-spring-boot-starter)
+
 * jsp: /WEB-INF/view/  
 
 * View Resolver  
