@@ -1,3 +1,8 @@
+```properties
+# mybatis
+mybatis.mapper-locations=classpath:com/sc/web/dao/mybatis/mapper/*.xml
+```
+
 ```sql
  -- Role
  -- MemberRole
