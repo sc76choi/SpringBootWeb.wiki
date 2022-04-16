@@ -155,4 +155,24 @@ create view NoticeView as
 select n.*, m.name memberName
   from notice n, member m
  where n.memberId = m.id;
+
+-- -----------------------------------------------------
+-- insert notice
+-- -----------------------------------------------------
+insert into notice (title, content, memberId) values ('제목1', '내용1', 1);
+insert into notice (title, content, memberId) values ('제목2', '내용2', 1);
+insert into notice (title, content, memberId) values ('제목3', '내용3', 1);
+insert into notice (title, content, memberId) values ('제목4', '내용4', 1);
+insert into notice (title, content, memberId) values ('제목5', '내용5', 1);
+insert into notice (title, content, memberId) values ('제목6', '내용6', 1);
+insert into notice (title, content, memberId) values ('제목7', '내용7', 1);
+insert into notice (title, content, memberId) values ('제목8', '내용8', 1);
+insert into notice (title, content, memberId) values ('제목9', '내용9', 1);
+insert into notice (title, content, memberId) values ('제목10', '내용10', 1);
+insert into notice (title, content, memberId) values ('제목11', '내용11', 1);
+insert into notice (title, content, memberId) values ('제목12', '내용12', 1);
+insert into notice (title, content, memberId) values ('제목13', '내용13', 1);
+insert into notice (title, content, memberId) values ('제목14', '내용14', 1);
+commit;
+
 ```
