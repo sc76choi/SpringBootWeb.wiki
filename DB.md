@@ -1,3 +1,5 @@
+[mybatis dynamic-sql](https://mybatis.org/mybatis-3/ko/dynamic-sql.html)
+
 ```properties
 # mybatis
 mybatis.mapper-locations=classpath:com/sc/web/dao/mybatis/mapper/*.xml
